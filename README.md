@@ -1,37 +1,59 @@
-# Table 6.1. Standard OOD Detection Results of ViT on ImageNet-1K
+# Table 1. Model Performance Averaged over Five Random Seeds
+
+| Backbone | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cifar10 | 90.14 &plusmn; 0.60 | 40.88 &plusmn; 2.49 | 92.94 &plusmn; 0.57 | 27.22 &plusmn; 1.97 | 92.01 &plusmn; 0.60 | 31.77 &plusmn; 2.10 |
+| Cifar100 | 77.38 &plusmn; 0.23 | 55.44 &plusmn; 0.45 | 84.51 &plusmn; 0.53 | 47.95 &plusmn; 1.42 | 82.14 &plusmn; 0.35 | 50.44 &plusmn; 0.88 |
+| ImageNet200 | 83.33 &plusmn; 0.03 | 55.71 &plusmn; 0.09 | 94.97 &plusmn; 0.03 | 20.96 &plusmn; 0.00 | 90.31 &plusmn; 0.01 | 34.86 &plusmn; 0.02 |
+| ImageNet1k | 80.06 &plusmn; 0.27 | 64.10 &plusmn; 0.50 | 96.67 &plusmn; 0.05 | 77.30 &plusmn; 0.22 | 90.02 &plusmn; 0.13 | 34.28 &plusmn; 0.31 |
+
+# Table 2.1. Performance of KPCA and KHE on ImageNet-200
 
 | Method | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
 | --- | --- | --- | --- | --- | --- | --- |
-| OpenMax | 73.64 | 88.76 | 89.27 | 55.50 | 81.45 | 72.13 |
-| MDS | 79.04 | 66.12 | 92.60 | 29.97 | 85.82 | 48.04 |
-| RMDS | 80.09 | 65.36 | 92.60 | 28.76 | 86.34 | 47.06 |
-| EBO | 62.41 | 93.19 | 78.98 | 85.35 | 70.70 | 89.27 |
-| ReAct | 69.26 | 84.49 | 85.69 | 53.93 | 77.48 | 69.21 |
-| VIM | 77.03 | 73.73 | 92.84 | 29.18 | 84.93 | 51.45 |
-| KNN | 74.11 | 70.47 | 90.81 | 31.93 | 82.46 | 51.20 |
-| ASH | 53.21 | 94.43 | 51.56 | 96.77 | 52.38 | 95.60 |
-| SHE | 76.11 | 70.88 | 92.42 | 27.12 | 84.27 | 49.00 |
-| GEN | 76.30 | 70.78 | 91.35 | 32.23 | 83.82 | 51.51 |
-| FDBD (2024) | 73.85 | 73.26 | 89.34 | 39.12 | 82.91 | 53.02 |
-| SCALE (2024) | 58.90 | 93.50 | 75.04 | 86.98 | 68.58 | 89.59 |
-| NCI (2025) | 73.71 | 74.69 | 88.45 | 44.34 | 82.56 | 56.48 |
-| CKE (our) | 77.03 | 66.88 | 92.25 | 27.68 | 86.16 | 43.36 |
+| PCA | 65.79 &plusmn; 0.50 | 76.73 &plusmn; 0.11 | 74.89 &plusmn; 0.30 | 60.78 &plusmn; 0.29 | 71.25 &plusmn; 0.17 | 67.16 &plusmn; 0.22 |
+| KPCA | 81.43 &plusmn; 0.17 | 58.91 &plusmn; 0.57 | 92.44 &plusmn; 0.17 | 31.44 &plusmn; 1.49 | 88.04 &plusmn; 0.14 | 42.43 &plusmn; 1.00 |
+| HE | 79.72 &plusmn; 0.38 | 67.5 &plusmn; 1.11 | 87.85 &plusmn; 0.77 | 48.48 &plusmn; 1.92 | 84.60 &plusmn; 0.60 | 56.09 &plusmn; 1.40 |
+| KHE | 81.70 &plusmn; 0.18 | 61.03 &plusmn; 0.74 | 93.42 &plusmn; 0.18 | 25.76 &plusmn; 0.79 | 88.72 &plusmn; 0.17 | 39.86 &plusmn; 0.71 |
 
-# Table 6.2. FSOOD Detection Results of ViT on ImageNet-1K
+# Table 2.2. Performance of KPCA and KHE on ImageNet-1K
 
 | Method | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
 | --- | --- | --- | --- | --- | --- | --- |
-| OpenMax | 61.41 | 91.41 | 79.25 | 67.29 | 70.33 | 79.35 |
-| MDS | 64.25 | 78.72 | 81.91 | 52.08 | 73.08 | 65.40 |
-| RMDS | 65.99 | 77.86 | 82.19 | 50.60 | 74.09 | 64.23 |
-| EBO | 51.65 | 94.37 | 67.79 | 87.73 | 59.72 | 91.05 |
-| ReAct | 54.44 | 89.85 | 71.68 | 68.92 | 63.06 | 79.39 |
-| VIM | 60.63 | 83.54 | 80.42 | 52.09 | 70.53 | 67.82 |
-| KNN | 57.15 | 81.11 | 76.10 | 52.77 | 66.62 | 66.94 |
-| ASH | 52.54 | 93.74 | 50.97 | 96.21 | 51.76 | 94.98 |
-| SHE | 61.07 | 80.54 | 80.30 | 48.01 | 70.68 | 64.28 |
-| GEN | 59.73 | 81.69 | 78.22 | 53.53 | 68.97 | 67.61 |
-| FDBD (2024) | 57.06 | 83.61 | 75.37 | 59.15 | 68.04 | 68.93 |
-| SCALE (2024) | 49.60 | 94.58 | 64.99 | 88.92 | 58.83 | 91.19 |
-| NCI (2025) | 60.33 | 81.96 | 79.85 | 49.71 | 72.04 | 62.37 |
-| CKE (our) | 59.65 | 79.56 | 78.93 | 50.60 | 71.22 | 62.18 |
+| PCA | 62.12 | 81.03 | 74.53 | 67.59 | 69.57 | 72.97 |
+| KPCA | 75.53 | 67.73 | 92.67 | 32.06 | 85.82 | 46.33 |
+| HE | 73.31 | 73.92 | 87.63 | 55.57 | 81.90 | 62.91 |
+| KHE | 70.76 | 71.9 | 92.10 | 33.53 | 83.56 | 48.88 |
+
+# Table 2.3. Performance of KPCA and KHE on CIFAR-10
+
+| Method | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PCA | 88.62 &plusmn; 0.96 | 41.97 &plusmn; 1.34 | 90.62 &plusmn; 0.64 | 31.63 &plusmn; 0.32 | 89.96 &plusmn; 0.75 | 35.07 &plusmn; 0.58 |
+| KPCA | 89.78 &plusmn; 0.31 | 38.37 &plusmn; 1.06 | 91.91 &plusmn; 0.13 | 27.85 &plusmn; 0.53 | 91.20 &plusmn; 0.06 | 31.36 &plusmn; 0.63 |
+| HE | 77.87 &plusmn; 1.64 | 83.80 &plusmn; 3.11 | 81.57 &plusmn; 2.67 | 74.05 &plusmn; 6.38 | 80.33 &plusmn; 1.89 | 77.30 &plusmn; 3.31 |
+| KHE | 89.56 &plusmn; 0.23 | 37.51 &plusmn; 0.21 | 91.81 &plusmn; 0.08 | 27.73 &plusmn; 0.21 | 91.06 &plusmn; 0.05 | 30.99 &plusmn; 0.04 |
+
+# Table 3. Comparison Results on the CIFAR-10 Dataset
+
+| Backbone | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
+| --- | --- | --- | --- | --- | --- | --- |
+| OpenMax | 87.62 &plusmn; 0.29 | 43.62 &plusmn; 2.27 | 89.62 &plusmn; 0.19 | 29.69 &plusmn; 1.21 | 88.95 &plusmn; 0.41 | 34.33 &plusmn; 3.11 |
+| ODIN | 82.87 &plusmn; 1.85 | 76.19 &plusmn; 6.08 | 87.96 &plusmn; 0.61 | 57.62 &plusmn; 4.24 | 86.26 &plusmn; 1.73 | 63.81 &plusmn; 8.14 |
+| MDS | 84.20 &plusmn; 2.40 | 49.90 &plusmn; 3.98 | 89.72 &plusmn; 1.36 | 32.22 &plusmn; 3.40 | 87.88 &plusmn; 2.05 | 38.11 &plusmn; 3.86 |
+| MDSEns | 60.43 &plusmn; 0.26 | 92.26 &plusmn; 0.20 | 73.90 &plusmn; 0.27 | 61.47 &plusmn; 0.48 | 69.41 &plusmn; 0.40 | 71.73 &plusmn; 0.53 |
+| RMDS | 89.80 &plusmn; 0.28 | 38.89 &plusmn; 2.39 | 92.20 &plusmn; 0.21 | 25.35 &plusmn; 0.73 | 91.40 &plusmn; 0.40 | 29.86 &plusmn; 1.92 |
+| Gram | 58.66 &plusmn; 4.83 | 90.87 &plusmn; 1.91 | 71.73 &plusmn; 3.20 | 72.34 &plusmn; 6.73 | 67.37 &plusmn; 5.04 | 78.51 &plusmn; 8.16 |
+| EBO | 87.58 &plusmn; 0.46 | 61.34 &plusmn; 4.63 | 91.21 &plusmn; 0.92 | 41.69 &plusmn; 5.32 | 90.00 &plusmn; 1.22 | 48.24 &plusmn; 7.39 |
+| ReAct | 87.11 &plusmn; 0.61 | 63.56 &plusmn; 7.33 | 90.42 &plusmn; 1.41 | 44.90 &plusmn; 8.37 | 89.31 &plusmn; 1.96 | 51.12 &plusmn; 11.75 |
+| VIM | 88.68 &plusmn; 0.28 | 44.84 &plusmn; 2.31 | 93.48 &plusmn; 0.24 | 25.05 &plusmn; 0.52 | 91.88 &plusmn; 0.37 | 31.65 &plusmn; 1.94 |
+| KNN | 90.64 &plusmn; 0.20 | 34.01 &plusmn; 0.38 | 92.96 &plusmn; 0.14 | 24.27 &plusmn; 0.40 | 92.19 &plusmn; 0.27 | 27.52 &plusmn; 0.88 |
+| ASH | 75.27 &plusmn; 1.04 | 86.78 &plusmn; 1.82 | 78.49 &plusmn; 2.58 | 79.03 &plusmn; 4.22 | 77.42 &plusmn; 3.76 | 81.61 &plusmn; 6.00 |
+| SHE | 81.54 &plusmn; 0.51 | 79.65 &plusmn; 3.47 | 85.32 &plusmn; 1.43 | 66.48 &plusmn; 5.98 | 84.06 &plusmn; 2.16 | 70.87 &plusmn; 9.31 |
+| GEN | 88.20 &plusmn; 0.30 | 53.67 &plusmn; 3.14 | 91.35 &plusmn; 0.69 | 34.73 &plusmn; 1.58 | 90.30 &plusmn; 1.02 | 41.04 &plusmn; 4.87 |
+| FDBD (2024) | 90.58 &plusmn; 0.17 | 35.31 &plusmn; 1.81 | 93.16 &plusmn; 0.44 | 23.91 &plusmn; 1.22 | 92.30 &plusmn; 0.26 | 27.71 &plusmn; 1.17 |
+| SCALE (2024) | 82.56 &plusmn; 0.44 | 80.45 &plusmn; 4.93 | 86.39 &plusmn; 2.28 | 67.53 &plusmn; 9.20 | 85.11 &plusmn; 1.56 | 71.83 &plusmn; 6.81 |
+| NAC (2024) | 90.93 &plusmn; 0.23 | 30.85 &plusmn; 0.19 | 94.60 &plusmn; 0.50 | 18.31 &plusmn; 0.93 | 93.37 &plusmn; 0.64 | 22.49 &plusmn; 1.27 |
+| NCI (2025) | 88.75 &plusmn; 0.28 | 46.81 &plusmn; 1.16 | 91.30 &plusmn; 0.35 | 30.81 &plusmn; 1.03 | 90.45 &plusmn; 0.15 | 36.15 &plusmn; 0.34 |
+| KAN (2025) | 90.99 &plusmn; 0.50 | 37.49 &plusmn; 2.36 | 95.69 &plusmn; 0.22 | 19.89 &plusmn; 1.19 | 94.12 &plusmn; 0.59 | 25.75 &plusmn; 2.35 |
+| Cifar10 | 90.14 &plusmn; 0.14 | 40.88 &plusmn; 3.28 | 92.94 &plusmn; 0.62 | 27.22 &plusmn; 2.59 | 92.01 &plusmn; 0.45 | 31.77 &plusmn; 2.81 |
