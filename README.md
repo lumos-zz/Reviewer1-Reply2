@@ -12,27 +12,27 @@
 | Method | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
 | --- | --- | --- | --- | --- | --- | --- |
 | PCA | 65.79 &plusmn; 0.50 | 76.73 &plusmn; 0.11 | 74.89 &plusmn; 0.30 | 60.78 &plusmn; 0.29 | 71.25 &plusmn; 0.17 | 67.16 &plusmn; 0.22 |
-| KPCA | 81.43 &plusmn; 0.17 | 58.91 &plusmn; 0.57 | 92.44 &plusmn; 0.17 | 31.44 &plusmn; 1.49 | 88.04 &plusmn; 0.14 | 42.43 &plusmn; 1.00 |
+| KPCA | **81.43 &plusmn; 0.17** | **58.91 &plusmn; 0.57** | **92.44 &plusmn; 0.17** | **31.44 &plusmn; 1.49** | **88.04 &plusmn; 0.14** | **42.43 &plusmn; 1.00** |
 | HE | 79.72 &plusmn; 0.38 | 67.5 &plusmn; 1.11 | 87.85 &plusmn; 0.77 | 48.48 &plusmn; 1.92 | 84.60 &plusmn; 0.60 | 56.09 &plusmn; 1.40 |
-| KHE | 81.70 &plusmn; 0.18 | 61.03 &plusmn; 0.74 | 93.42 &plusmn; 0.18 | 25.76 &plusmn; 0.79 | 88.72 &plusmn; 0.17 | 39.86 &plusmn; 0.71 |
+| KHE | **81.70 &plusmn; 0.18** | **61.03 &plusmn; 0.74** | **93.42 &plusmn; 0.18** | **25.76 &plusmn; 0.79** | **88.72 &plusmn; 0.17** | **39.86 &plusmn; 0.71** |
 
 # Table 2.2. Performance of KPCA and KHE on ImageNet-1K
 
 | Method | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
 | --- | --- | --- | --- | --- | --- | --- |
 | PCA | 62.12 | 81.03 | 74.53 | 67.59 | 69.57 | 72.97 |
-| KPCA | 75.53 | 67.73 | 92.67 | 32.06 | 85.82 | 46.33 |
-| HE | 73.31 | 73.92 | 87.63 | 55.57 | 81.90 | 62.91 |
-| KHE | 70.76 | 71.9 | 92.10 | 33.53 | 83.56 | 48.88 |
+| KPCA | **75.53** | **67.73** | **92.67** | **32.06** | **85.82** | **46.33** |
+| HE | **73.31** | 73.92 | 87.63 | 55.57 | 81.90 | 62.91 |
+| KHE | 70.76 | **71.9** | **92.10** | **33.53** | **83.56** | **48.88** |
 
 # Table 2.3. Performance of KPCA and KHE on CIFAR-10
 
 | Method | Near-OOD AUROC | Near-OOD FPR95 | Far-OOD AUROC | Far-OOD FPR95 | ALL AUROC | ALL FPR95 |
 | --- | --- | --- | --- | --- | --- | --- |
 | PCA | 88.62 &plusmn; 0.96 | 41.97 &plusmn; 1.34 | 90.62 &plusmn; 0.64 | 31.63 &plusmn; 0.32 | 89.96 &plusmn; 0.75 | 35.07 &plusmn; 0.58 |
-| KPCA | 89.78 &plusmn; 0.31 | 38.37 &plusmn; 1.06 | 91.91 &plusmn; 0.13 | 27.85 &plusmn; 0.53 | 91.20 &plusmn; 0.06 | 31.36 &plusmn; 0.63 |
+| KPCA | **89.78 &plusmn; 0.31** | **38.37 &plusmn; 1.06** | **91.91 &plusmn; 0.13** | **27.85 &plusmn; 0.53** | **91.20 &plusmn; 0.06** | **31.36 &plusmn; 0.63** |
 | HE | 77.87 &plusmn; 1.64 | 83.80 &plusmn; 3.11 | 81.57 &plusmn; 2.67 | 74.05 &plusmn; 6.38 | 80.33 &plusmn; 1.89 | 77.30 &plusmn; 3.31 |
-| KHE | 89.56 &plusmn; 0.23 | 37.51 &plusmn; 0.21 | 91.81 &plusmn; 0.08 | 27.73 &plusmn; 0.21 | 91.06 &plusmn; 0.05 | 30.99 &plusmn; 0.04 |
+| KHE | **89.56 &plusmn; 0.23** | **37.51 &plusmn; 0.21** | **91.81 &plusmn; 0.08** | **27.73 &plusmn; 0.21** | **91.06 &plusmn; 0.05** | **30.99 &plusmn; 0.04** |
 
 # Table 3. Comparison Results on the CIFAR-10 Dataset
 
@@ -53,7 +53,7 @@
 | GEN | 88.20 &plusmn; 0.30 | 53.67 &plusmn; 3.14 | 91.35 &plusmn; 0.69 | 34.73 &plusmn; 1.58 | 90.30 &plusmn; 1.02 | 41.04 &plusmn; 4.87 |
 | FDBD (2024) | 90.58 &plusmn; 0.17 | 35.31 &plusmn; 1.81 | 93.16 &plusmn; 0.44 | 23.91 &plusmn; 1.22 | 92.30 &plusmn; 0.26 | 27.71 &plusmn; 1.17 |
 | SCALE (2024) | 82.56 &plusmn; 0.44 | 80.45 &plusmn; 4.93 | 86.39 &plusmn; 2.28 | 67.53 &plusmn; 9.20 | 85.11 &plusmn; 1.56 | 71.83 &plusmn; 6.81 |
-| NAC (2024) | 90.93 &plusmn; 0.23 | 30.85 &plusmn; 0.19 | 94.60 &plusmn; 0.50 | 18.31 &plusmn; 0.93 | 93.37 &plusmn; 0.64 | 22.49 &plusmn; 1.27 |
+| NAC (2024) | 90.93 &plusmn; 0.23 | **30.85 &plusmn; 0.19** | 94.60 &plusmn; 0.50 | **18.31 &plusmn; 0.93** | 93.37 &plusmn; 0.64 | **22.49 &plusmn; 1.27** |
 | NCI (2025) | 88.75 &plusmn; 0.28 | 46.81 &plusmn; 1.16 | 91.30 &plusmn; 0.35 | 30.81 &plusmn; 1.03 | 90.45 &plusmn; 0.15 | 36.15 &plusmn; 0.34 |
-| KAN (2025) | 90.99 &plusmn; 0.50 | 37.49 &plusmn; 2.36 | 95.69 &plusmn; 0.22 | 19.89 &plusmn; 1.19 | 94.12 &plusmn; 0.59 | 25.75 &plusmn; 2.35 |
+| KAN (2025) | **90.99 &plusmn; 0.50** | 37.49 &plusmn; 2.36 | **95.69 &plusmn; 0.22** | 19.89 &plusmn; 1.19 | **94.12 &plusmn; 0.59** | 25.75 &plusmn; 2.35 |
 | Cifar10 | 90.14 &plusmn; 0.14 | 40.88 &plusmn; 3.28 | 92.94 &plusmn; 0.62 | 27.22 &plusmn; 2.59 | 92.01 &plusmn; 0.45 | 31.77 &plusmn; 2.81 |
